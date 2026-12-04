@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://storyprogress.github.io/minecraft-crash-fix/sitemap.xml

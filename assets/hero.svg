@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Minecraft Crash Log Analyzer banner">
+<defs>
+  <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#fdfaf3"/><stop offset="1" stop-color="#f4efe4"/>
+  </linearGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#wash)"/>
+<circle cx="1010" cy="160" r="300" fill="#7d6a3a" fill-opacity=".10"/>
+<circle cx="1130" cy="500" r="190" fill="#6a4f63" fill-opacity=".12"/>
+<rect x="96" y="118" width="64" height="5" rx="2.5" fill="#7d6a3a"/>
+<text x="96" y="251" fill="#26221b" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="82" font-weight="700" letter-spacing="-1">Minecraft Crash</text><text x="96" y="349" fill="#26221b" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="82" font-weight="700" letter-spacing="-1">Log Analyzer</text>
+<text x="96" y="415" fill="#6e6558" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="24">Reads a Minecraft crash report and names the mod to fix</text>
+<text x="96" y="548" fill="#6e6558" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="17" letter-spacing=".4">Version 1.0.0  ·  Windows</text>
+</svg>
