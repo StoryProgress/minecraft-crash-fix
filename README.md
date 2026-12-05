@@ -10,7 +10,10 @@
 </div>
 
 <div align="center">
-<a href="https://storyprogress.github.io/minecraft-crash-fix/"><img src="assets/hero.svg" alt="Minecraft Crash Fix panel preview" width="920"></a>
+<a href="https://storyprogress.github.io/minecraft-crash-fix/"><img src="assets/screenshots/panel-main.png" alt="Minecraft Crash Fix — concept of the main panel window" width="920"></a>
+<br>
+<a href="https://storyprogress.github.io/minecraft-crash-fix/"><img src="assets/screenshots/panel-export.png" alt="Minecraft Crash Fix — concept of the export and history window" width="920"></a>
+<p><em>Concept interface renders, drawn for this page — not live screenshots of the app.</em></p>
 </div>
 
 ## In one screen
@@ -71,34 +74,24 @@ Use it in offline and single-player modes only. The tool has no path to other pl
 ## Asked often
 
 <details>
-<summary>Can it tell me which mod crashed Minecraft?</summary>
+<summary>Which Minecraft Crash version does this work with?</summary>
 
-Usually yes, if a mod frame sits near the top of the trace. When the crash comes from vanilla code or the loader itself, the report names the loader and the analyzer says so.
+The panel is not wired into the Minecraft Crash binaries, so it keeps working across patches. If an update renames quests, items or menus, your old rows stay readable and you simply retype the labels that changed — nothing breaks on its own.
 </details>
 <details>
-<summary>Does it work with both Forge and Fabric?</summary>
+<summary>Will Minecraft Crash online protection notice Minecraft Crash Fix?</summary>
 
-Both are read, along with the mixin traces Fabric produces and the mod loading errors Forge prints. The rules differ per loader, so the same line is not read the same way on both.
+Only offline play is the idea here. The tool never reads game memory, injects into the process or edits Minecraft Crash files; it writes plain data inside its own folder. Systems like BattlEye, EasyAntiCheat or Vanguard see nothing unusual, and on a single-player machine none of them even runs against it.
 </details>
 <details>
-<summary>What if the crash report is empty or very short?</summary>
+<summary>Where are my entries and backups stored?</summary>
 
-Some crashes end before the report is written. Paste the launcher output instead; the analyzer reads the last mod loaded and any error line that came before the exit. The panel keeps its own notes beside the app, so the original game files stay unchanged. The answer stays on the same screen.
+Everything lives in a data folder next to Minecraft Crash Fix itself, written the moment you type a value. Copy that folder before moving PCs, and after a game update the same files reopen exactly where you left them, with the older entries kept for comparison.
 </details>
 <details>
-<summary>Does it change my mods automatically?</summary>
+<summary>Can I export the lists or move them to another PC?</summary>
 
-No. Every change is listed for you to make. Config backups are the only thing the tool writes, and they exist so you can step back. The panel keeps its own notes beside the app, so the original game files stay unchanged. The answer stays on the same screen.
-</details>
-<details>
-<summary>Will it fix a crash caused by a mixin conflict?</summary>
-
-It names the two mods whose mixins overlap and suggests which one to remove or downgrade. Whether the mixin itself is faulty is a question for the mod authors. The panel keeps its own notes beside the app, so the original game files stay unchanged. The answer stays on the same screen.
-</details>
-<details>
-<summary>Do I need to launch the game through the analyzer?</summary>
-
-No. Start Minecraft the way you normally do, let it crash, then hand the report over. The analyzer only reads the result of that launch. The panel keeps its own notes beside the app, so the original game files stay unchanged. The answer stays on the same screen.
+Yes. The saved rows are plain files in the app folder, and the export view writes them out as a readable text list. Move the folder or the export to the new machine, start the panel there, and it picks the data up from the first launch.
 </details>
 
 ## Independence
