@@ -1,6 +1,6 @@
 # Security
 
-Minecraft Crash Log Analyzer is a local, offline utility. It does not collect analytics and does not
+Minecraft Crash Fix is a local, offline utility. It does not collect analytics and does not
 send game data anywhere.
 
 ## Reporting
