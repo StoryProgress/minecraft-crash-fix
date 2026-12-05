@@ -10,10 +10,7 @@
 </div>
 
 <div align="center">
-<a href="https://storyprogress.github.io/minecraft-crash-fix/"><img src="assets/screenshots/panel-main.png" alt="Minecraft Crash Fix — concept of the main panel window" width="920"></a>
-<br>
-<a href="https://storyprogress.github.io/minecraft-crash-fix/"><img src="assets/screenshots/panel-export.png" alt="Minecraft Crash Fix — concept of the export and history window" width="920"></a>
-<p><em>Concept interface renders, drawn for this page — not live screenshots of the app.</em></p>
+<a href="https://storyprogress.github.io/minecraft-crash-fix/"><img src="assets/hero.svg" alt="Minecraft Crash Fix preview banner" width="920"></a>
 </div>
 
 ## In one screen
