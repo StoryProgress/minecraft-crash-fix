@@ -73,7 +73,7 @@
       <div class="dl-copy">
         <p class="eyebrow">Build channel</p>
         <h2 id="download-title">Install Minecraft Crash Fix</h2>
-        <p>The build is a single download for Windows. Get it, point it at your next crash report, and read the fix list before you touch the mod pack again. The download delivers the 1.0.0 archive as published here. The download delivers the 1.0.0 archive as published here. The download delivers the 1.0.0 archive as published here. The download delivers the 1.0.0 archive as published here.</p>
+        <p>The build is a single download for Windows. Get it, point it at your next crash report, and read the fix list before you touch the mod pack again. The download delivers the 1.0.0 archive as published here. The download delivers the 1.0.0 archive as published here. The download delivers the 1.0.0 archive as published here. The download delivers the 1.0.0 archive as published here. The download delivers the 1.0.0 archive as published here.</p>
         <dl class="facts">
           <div><dt>Release</dt><dd>1.0.0</dd></div>
           <div><dt>Runs on</dt><dd>Windows 10 and 11, 64-bit</dd></div>
@@ -148,28 +148,20 @@
       </div>
       <div class="faq-grid">
         <details class="reveal">
-          <summary>Can it tell me which mod crashed Minecraft?</summary>
-          <p>Usually yes, if a mod frame sits near the top of the trace. When the crash comes from vanilla code or the loader itself, the report names the loader and the analyzer says so.</p>
+          <summary>Which Minecraft Crash version does this work with?</summary>
+          <p>The panel is not wired into the Minecraft Crash binaries, so it keeps working across patches. If an update renames quests, items or menus, your old rows stay readable and you simply retype the labels that changed — nothing breaks on its own.</p>
         </details>
         <details class="reveal">
-          <summary>Does it work with both Forge and Fabric?</summary>
-          <p>Both are read, along with the mixin traces Fabric produces and the mod loading errors Forge prints. The rules differ per loader, so the same line is not read the same way on both.</p>
+          <summary>Will Minecraft Crash online protection notice Minecraft Crash Fix?</summary>
+          <p>Only offline play is the idea here. The tool never reads game memory, injects into the process or edits Minecraft Crash files; it writes plain data inside its own folder. Systems like BattlEye, EasyAntiCheat or Vanguard see nothing unusual, and on a single-player machine none of them even runs against it.</p>
         </details>
         <details class="reveal">
-          <summary>What if the crash report is empty or very short?</summary>
-          <p>Some crashes end before the report is written. Paste the launcher output instead; the analyzer reads the last mod loaded and any error line that came before the exit. The panel keeps its own notes beside the app, so the original game files stay unchanged. The answer stays on the same screen.</p>
+          <summary>Where are my entries and backups stored?</summary>
+          <p>Everything lives in a data folder next to Minecraft Crash Fix itself, written the moment you type a value. Copy that folder before moving PCs, and after a game update the same files reopen exactly where you left them, with the older entries kept for comparison.</p>
         </details>
         <details class="reveal">
-          <summary>Does it change my mods automatically?</summary>
-          <p>No. Every change is listed for you to make. Config backups are the only thing the tool writes, and they exist so you can step back. The panel keeps its own notes beside the app, so the original game files stay unchanged. The answer stays on the same screen.</p>
-        </details>
-        <details class="reveal">
-          <summary>Will it fix a crash caused by a mixin conflict?</summary>
-          <p>It names the two mods whose mixins overlap and suggests which one to remove or downgrade. Whether the mixin itself is faulty is a question for the mod authors. The panel keeps its own notes beside the app, so the original game files stay unchanged. The answer stays on the same screen.</p>
-        </details>
-        <details class="reveal">
-          <summary>Do I need to launch the game through the analyzer?</summary>
-          <p>No. Start Minecraft the way you normally do, let it crash, then hand the report over. The analyzer only reads the result of that launch. The panel keeps its own notes beside the app, so the original game files stay unchanged. The answer stays on the same screen.</p>
+          <summary>Can I export the lists or move them to another PC?</summary>
+          <p>Yes. The saved rows are plain files in the app folder, and the export view writes them out as a readable text list. Move the folder or the export to the new machine, start the panel there, and it picks the data up from the first launch.</p>
         </details>
       </div>
     </section>
@@ -226,7 +218,6 @@
           MIT License · offline by design
         </div>
       </div>
-      <p class="keywords">Search terms: minecraft crash fix, minecraft crash report analyzer, forge crash log reader, fabric crash report fix, minecraft mod conflict finder, missing dependency minecraft mod, minecraft crash log explained, minecraft, crash-report, crash-log, mod-conflicts, forge, fabric, modded-minecraft, missing-dependencies</p>
       <p style="margin-top:14px;font-size:.74rem">Not produced or approved by any publisher. Names are referenced so owners can find the right build.</p>
     </div>
   </footer>
